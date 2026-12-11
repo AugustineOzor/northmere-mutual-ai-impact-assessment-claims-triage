@@ -68,7 +68,4 @@ Each factor is scored 1–3. Total 5–15: Low, Medium, High or Critical.
 - Writing decisions and conditions that can be tested, with consequences
 - Approval records with one accountable party per decision
 
-## Author
 
-**Augustine Ozor** · AI Governance and GRC
-[LinkedIn](https://www.linkedin.com/in/augustinetettehozor/) · [Portfolio](https://augustineozor.github.io)
